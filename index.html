@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spark Que Tech Solutions</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      padding-top: 72px; /* FIX for fixed navbar */
+    }
+
+    .navbar-brand {
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #0d6efd, #6610f2);
+      color: white;
+      padding: 90px 0;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+    }
+
+    .hero .btn {
+      padding: 14px 36px;
+      border-radius: 30px;
+      font-weight: 500;
+    }
+
+    /* Common Section Padding */
+    .section-padding {
+      padding: 90px 0;
+    }
+
+    /* Services Cards */
+    .service-card {
+      border: none;
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+    }
+
+    .service-card i {
+      background: rgba(13,110,253,0.1);
+      padding: 16px;
+      border-radius: 50%;
+    }
+
+    /* Contact Form */
+    #contact input, 
+    #contact textarea {
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    #contact button {
+      border-radius: 30px;
+      padding: 12px;
+      font-weight: 500;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0b0b0b;
+      color: #aaa;
+      padding: 40px 0;
+    }
+
+    footer a {
+      color: #aaa;
+      margin: 0 12px;
+      font-size: 20px;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #0d6efd;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Spark Que Tech Solutions</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero text-center">
+  <div class="container">
+    <h1 class="fw-bold">Spark Que Tech Solutions</h1>
+    <p class="lead mt-3">Our wish to accomplish your wish.</p>
+    <a href="#contact" class="btn btn-light btn-lg mt-4">Get Free Consultation</a>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section-padding">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <img 
+          src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+          class="img-fluid rounded-4 shadow"
+          alt="Spark Que Tech Solutions Team">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="fw-semibold">About Us</h2>
+        <p class="mt-4">
+          Spark Que Tech Solutions is a technology-focused company helping businesses grow through reliable IT services, digital solutions, and skilled talent.
+        </p>
+        <p>
+          We specialize in web development, digital marketing, data analytics, CRM solutions, and IT staff augmentation for startups and growing enterprises.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="section-padding bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-semibold">Our Services</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100 text-center p-4">
+          <i class="bi bi-code-slash fs-1 text-primary"></i>
+          <h5 class="mt-3">Web Development</h5>
+          <p>Modern and scalable websites built for performance.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100 text-center p-4">
+          <i class="bi bi-graph-up-arrow fs-1 text-primary"></i>
+          <h5 class="mt-3">Digital Marketing & SEO</h5>
+          <p>Strategies that increase traffic and conversions.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100 text-center p-4">
+          <i class="bi bi-bar-chart-line fs-1 text-primary"></i>
+          <h5 class="mt-3">Data Analytics & CRM</h5>
+          <p>Data-driven insights for smarter decisions.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100 text-center p-4">
+          <i class="bi bi-people fs-1 text-primary"></i>
+          <h5 class="mt-3">IT Staff Augmentation</h5>
+          <p>Skilled professionals to scale your team.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="section-padding">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-semibold">Why Choose Us</h2>
+    </div>
+    <div class="row text-center g-4">
+      <div class="col-md-3">
+        <i class="bi bi-lightning-charge fs-1 text-primary"></i>
+        <p class="mt-3">Startup-friendly approach</p>
+      </div>
+      <div class="col-md-3">
+        <i class="bi bi-currency-rupee fs-1 text-primary"></i>
+        <p class="mt-3">Cost-effective solutions</p>
+      </div>
+      <div class="col-md-3">
+        <i class="bi bi-award fs-1 text-primary"></i>
+        <p class="mt-3">Skilled technical team</p>
+      </div>
+      <div class="col-md-3">
+        <i class="bi bi-heart fs-1 text-primary"></i>
+        <p class="mt-3">Client-focused delivery</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section-padding bg-light">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+        <h2 class="text-center fw-semibold mb-4">Get In Touch</h2>
+        <form onsubmit="handleSubmit(event)">
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email" required>
+          </div>
+          <div class="mb-3">
+            <input type="tel" class="form-control" placeholder="Phone Number" required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+          </div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <div class="container">
+    <p class="mb-2">© 2026 Spark Que Tech Solutions</p>
+    <div>
+      <a href="#"><i class="bi bi-linkedin"></i></a>
+      <a href="#"><i class="bi bi-instagram"></i></a>
+      <a href="#"><i class="bi bi-twitter"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    alert("Thank you! We will get back to you soon.");
+  }
+</script>
+
+</body>
+</html>
